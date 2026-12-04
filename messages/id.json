@@ -1,0 +1,154 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang Kami",
+    "services": "Layanan",
+    "portfolio": "Portofolio",
+    "team": "Tenaga Ahli",
+    "legality": "Legalitas",
+    "contact": "Kontak Kami"
+  },
+  "home": {
+    "hero": {
+      "title": "Solusi Lingkungan Terpercaya untuk Masa Depan Berkelanjutan",
+      "subtitle": "PT Greenfield Environment Solution mendampingi kebutuhan AMDAL, UKL-UPL, DELH/DPLH, RKL-RPL Rinci, RINTEK, dan PERTEK untuk kepatuhan lingkungan bisnis Anda.",
+      "cta": "Konsultasi Sekarang",
+      "learnMore": "Pelajari Lebih Lanjut"
+    },
+    "stats": {
+      "projects": "Proyek Selesai",
+      "clients": "Klien Puas",
+      "provinces": "Provinsi Terjangkau",
+      "years": "Tahun Pengalaman"
+    },
+    "services": {
+      "title": "Layanan Kami",
+      "subtitle": "Solusi lengkap untuk kepatuhan lingkungan bisnis Anda",
+      "viewAll": "Lihat Semua Layanan",
+      "learnMore": "Selengkapnya"
+    },
+    "portfolio": {
+      "title": "Proyek Terbaru",
+      "subtitle": "Portofolio proyek yang telah kami kerjakan",
+      "viewAll": "Lihat Semua Proyek"
+    },
+    "cta": {
+      "title": "Siap Berkolaborasi dengan Kami?",
+      "subtitle": "Hubungi tim ahli kami untuk konsultasi gratis",
+      "button": "Hubungi Kami"
+    }
+  },
+  "about": {
+    "title": "Tentang Kami",
+    "subtitle": "Mengenal lebih dekat PT Greenfield Environment Solution",
+    "mission": {
+      "title": "Misi Kami",
+      "description": "Memberikan solusi lingkungan yang inovatif dan berkelanjutan untuk mendukung pembangunan yang bertanggung jawab."
+    },
+    "vision": {
+      "title": "Visi Kami",
+      "description": "Menjadi konsultan lingkungan terdepan di Indonesia yang dipercaya oleh berbagai sektor industri."
+    },
+    "values": {
+      "title": "Nilai-Nilai Kami",
+      "integrity": "Integritas",
+      "excellence": "Keunggulan",
+      "innovation": "Inovasi",
+      "sustainability": "Keberlanjutan"
+    },
+    "history": {
+      "title": "Sejarah Perusahaan",
+      "description": "Perjalanan kami dalam memberikan solusi lingkungan terbaik"
+    }
+  },
+  "services": {
+    "title": "Layanan Kami",
+    "subtitle": "Pendampingan dokumen teknis, persetujuan lingkungan, dan kepatuhan operasional yang disesuaikan dengan kebutuhan usaha Anda",
+    "categories": {
+      "all": "Semua Layanan",
+      "assessment": "Kajian Lingkungan",
+      "compliance": "Kepatuhan Regulasi",
+      "monitoring": "Pemantauan"
+    },
+    "detail": {
+      "overview": "Gambaran Umum",
+      "benefits": "Manfaat",
+      "process": "Proses",
+      "contact": "Tertarik dengan layanan ini?"
+    }
+  },
+  "portfolio": {
+    "title": "Portofolio",
+    "subtitle": "Proyek-proyek yang telah kami kerjakan",
+    "filter": {
+      "all": "Semua Proyek",
+      "featured": "Proyek Unggulan"
+    },
+    "detail": {
+      "client": "Klien",
+      "location": "Lokasi",
+      "year": "Tahun",
+      "category": "Kategori",
+      "description": "Deskripsi Proyek",
+      "outcomes": "Hasil"
+    }
+  },
+  "team": {
+    "title": "Tenaga Ahli",
+    "subtitle": "Tim profesional berpengalaman kami",
+    "expertise": "Keahlian",
+    "credentials": "Kredensial",
+    "contact": "Hubungi"
+  },
+  "legality": {
+    "title": "Legalitas",
+    "subtitle": "Sertifikasi dan legalitas perusahaan kami",
+    "certifications": "Sertifikasi",
+    "licenses": "Lisensi",
+    "issuer": "Penerbit",
+    "validUntil": "Berlaku Hingga",
+    "download": "Unduh Dokumen"
+  },
+  "contact": {
+    "title": "Kontak Kami",
+    "subtitle": "Hubungi kami untuk konsultasi dan informasi lebih lanjut",
+    "form": {
+      "name": "Nama Lengkap",
+      "email": "Alamat Email",
+      "company": "Nama Perusahaan",
+      "phone": "Nomor Telepon",
+      "service": "Layanan yang Diminati",
+      "selectService": "Pilih Layanan",
+      "message": "Pesan",
+      "submit": "Kirim Pesan",
+      "sending": "Mengirim...",
+      "success": "Pesan berhasil dikirim! Kami akan menghubungi Anda segera.",
+      "error": "Terjadi kesalahan. Silakan coba lagi."
+    },
+    "info": {
+      "address": "Alamat",
+      "phone": "Telepon",
+      "email": "Email",
+      "hours": "Jam Operasional"
+    }
+  },
+  "common": {
+    "loading": "Memuat...",
+    "readMore": "Baca Selengkapnya",
+    "viewDetails": "Lihat Detail",
+    "backToList": "Kembali ke Daftar",
+    "share": "Bagikan",
+    "download": "Unduh",
+    "notFound": "Halaman tidak ditemukan",
+    "backHome": "Kembali ke Beranda"
+  },
+  "footer": {
+    "description": "Konsultan lingkungan terpercaya untuk pendampingan AMDAL, UKL-UPL, DELH/DPLH, RKL-RPL Rinci, RINTEK, PERTEK, dan kepatuhan lingkungan bisnis Anda.",
+    "quickLinks": "Tautan Cepat",
+    "services": "Layanan",
+    "contact": "Kontak",
+    "followUs": "Ikuti Kami",
+    "copyright": "Hak Cipta",
+    "allRights": "Semua Hak Dilindungi"
+  }
+}

@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+TIMEFORMAT='Step completed in %3R seconds'
+
+echo 'Checking the orb-provided Node.js toolchain'
+# Sanity requires Node 20.19+ (excluding early Node 22 releases).
+node -e '
+  const [major, minor] = process.versions.node.split(".").map(Number)
+  if (!((major === 20 && minor >= 19) || (major === 22 && minor >= 12) || major >= 23)) {
+    throw new Error("Use Node.js 22.12+ in the orb base environment")
+  }
+  console.log(`Node.js ${process.versions.node}`)
+'
+
+echo 'Installing locked dependencies (including development tools)'
+# Use npm's cached, exact package rather than the base image's pnpm binary.
+package_manager="$(node -p 'require("./package.json").packageManager')"
+time npm exec --yes --prefer-offline --package="$package_manager" -- pnpm install --frozen-lockfile --prod=false
+
+echo 'Orb setup complete; configure Sanity, Resend, and admin credentials per thread as needed'

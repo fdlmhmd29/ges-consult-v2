@@ -1,0 +1,154 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "services": "服务",
+    "portfolio": "项目案例",
+    "team": "专家团队",
+    "legality": "资质证书",
+    "contact": "联系我们"
+  },
+  "home": {
+    "hero": {
+      "title": "可持续未来的可靠环境解决方案",
+      "subtitle": "PT Greenfield Environment Solution 为企业环境合规提供 AMDAL、UKL-UPL、DELH/DPLH、详细 RKL-RPL、RINTEK 和 PERTEK 咨询支持。",
+      "cta": "立即咨询",
+      "learnMore": "了解更多"
+    },
+    "stats": {
+      "projects": "已完成项目",
+      "clients": "满意客户",
+      "provinces": "覆盖省份",
+      "years": "年经验"
+    },
+    "services": {
+      "title": "我们的服务",
+      "subtitle": "为您的企业提供完整的环境合规解决方案",
+      "viewAll": "查看全部服务",
+      "learnMore": "了解更多"
+    },
+    "portfolio": {
+      "title": "近期项目",
+      "subtitle": "我们已完成的项目案例",
+      "viewAll": "查看全部项目"
+    },
+    "cta": {
+      "title": "准备与我们合作？",
+      "subtitle": "联系我们的专家团队获取免费咨询",
+      "button": "联系我们"
+    }
+  },
+  "about": {
+    "title": "关于我们",
+    "subtitle": "了解 PT Greenfield Environment Solution",
+    "mission": {
+      "title": "我们的使命",
+      "description": "提供创新和可持续的环境解决方案，支持负责任的发展。"
+    },
+    "vision": {
+      "title": "我们的愿景",
+      "description": "成为印度尼西亚领先的环境咨询公司，获得各行业的信赖。"
+    },
+    "values": {
+      "title": "我们的价值观",
+      "integrity": "诚信",
+      "excellence": "卓越",
+      "innovation": "创新",
+      "sustainability": "可持续性"
+    },
+    "history": {
+      "title": "公司历史",
+      "description": "我们提供最佳环境解决方案的历程"
+    }
+  },
+  "services": {
+    "title": "我们的服务",
+    "subtitle": "根据企业需求提供技术文件、环境审批和运营合规支持",
+    "categories": {
+      "all": "全部服务",
+      "assessment": "环境评估",
+      "compliance": "法规合规",
+      "monitoring": "监测"
+    },
+    "detail": {
+      "overview": "概述",
+      "benefits": "优势",
+      "process": "流程",
+      "contact": "对此服务感兴趣？"
+    }
+  },
+  "portfolio": {
+    "title": "项目案例",
+    "subtitle": "我们已完成的项目",
+    "filter": {
+      "all": "全部项目",
+      "featured": "精选项目"
+    },
+    "detail": {
+      "client": "客户",
+      "location": "地点",
+      "year": "年份",
+      "category": "类别",
+      "description": "项目描述",
+      "outcomes": "成果"
+    }
+  },
+  "team": {
+    "title": "专家团队",
+    "subtitle": "我们经验丰富的专业团队",
+    "expertise": "专长",
+    "credentials": "资质",
+    "contact": "联系"
+  },
+  "legality": {
+    "title": "资质证书",
+    "subtitle": "我们公司的认证和法律文件",
+    "certifications": "认证",
+    "licenses": "许可证",
+    "issuer": "颁发机构",
+    "validUntil": "有效期至",
+    "download": "下载文件"
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "联系我们获取咨询和更多信息",
+    "form": {
+      "name": "姓名",
+      "email": "电子邮箱",
+      "company": "公司名称",
+      "phone": "电话号码",
+      "service": "感兴趣的服务",
+      "selectService": "选择服务",
+      "message": "留言",
+      "submit": "发送消息",
+      "sending": "发送中...",
+      "success": "消息发送成功！我们会尽快与您联系。",
+      "error": "发生错误，请重试。"
+    },
+    "info": {
+      "address": "地址",
+      "phone": "电话",
+      "email": "邮箱",
+      "hours": "营业时间"
+    }
+  },
+  "common": {
+    "loading": "加载中...",
+    "readMore": "阅读更多",
+    "viewDetails": "查看详情",
+    "backToList": "返回列表",
+    "share": "分享",
+    "download": "下载",
+    "notFound": "页面未找到",
+    "backHome": "返回首页"
+  },
+  "footer": {
+    "description": "值得信赖的环境顾问，提供 AMDAL、UKL-UPL、DELH/DPLH、详细 RKL-RPL、RINTEK、PERTEK 及环境合规支持。",
+    "quickLinks": "快速链接",
+    "services": "服务",
+    "contact": "联系方式",
+    "followUs": "关注我们",
+    "copyright": "版权所有",
+    "allRights": "保留所有权利"
+  }
+}

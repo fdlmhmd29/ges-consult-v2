@@ -1,0 +1,154 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "team": "Expert Team",
+    "legality": "Legality",
+    "contact": "Contact Us"
+  },
+  "home": {
+    "hero": {
+      "title": "Trusted Environmental Solutions for a Sustainable Future",
+      "subtitle": "PT Greenfield Environment Solution supports AMDAL, UKL-UPL, DELH/DPLH, Detailed RKL-RPL, RINTEK, and PERTEK needs for business environmental compliance.",
+      "cta": "Consult Now",
+      "learnMore": "Learn More"
+    },
+    "stats": {
+      "projects": "Projects Completed",
+      "clients": "Satisfied Clients",
+      "provinces": "Provinces Covered",
+      "years": "Years of Experience"
+    },
+    "services": {
+      "title": "Our Services",
+      "subtitle": "Complete solutions for your business environmental compliance",
+      "viewAll": "View All Services",
+      "learnMore": "Learn More"
+    },
+    "portfolio": {
+      "title": "Recent Projects",
+      "subtitle": "Portfolio of projects we have completed",
+      "viewAll": "View All Projects"
+    },
+    "cta": {
+      "title": "Ready to Collaborate with Us?",
+      "subtitle": "Contact our expert team for a free consultation",
+      "button": "Contact Us"
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Get to know PT Greenfield Environment Solution",
+    "mission": {
+      "title": "Our Mission",
+      "description": "To provide innovative and sustainable environmental solutions to support responsible development."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "description": "To become Indonesia's leading environmental consultant trusted by various industry sectors."
+    },
+    "values": {
+      "title": "Our Values",
+      "integrity": "Integrity",
+      "excellence": "Excellence",
+      "innovation": "Innovation",
+      "sustainability": "Sustainability"
+    },
+    "history": {
+      "title": "Company History",
+      "description": "Our journey in providing the best environmental solutions"
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Technical document, environmental approval, and operational compliance assistance tailored to your business needs",
+    "categories": {
+      "all": "All Services",
+      "assessment": "Environmental Assessment",
+      "compliance": "Regulatory Compliance",
+      "monitoring": "Monitoring"
+    },
+    "detail": {
+      "overview": "Overview",
+      "benefits": "Benefits",
+      "process": "Process",
+      "contact": "Interested in this service?"
+    }
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "subtitle": "Projects we have completed",
+    "filter": {
+      "all": "All Projects",
+      "featured": "Featured Projects"
+    },
+    "detail": {
+      "client": "Client",
+      "location": "Location",
+      "year": "Year",
+      "category": "Category",
+      "description": "Project Description",
+      "outcomes": "Outcomes"
+    }
+  },
+  "team": {
+    "title": "Expert Team",
+    "subtitle": "Our experienced professional team",
+    "expertise": "Expertise",
+    "credentials": "Credentials",
+    "contact": "Contact"
+  },
+  "legality": {
+    "title": "Legality",
+    "subtitle": "Our company certifications and legal documents",
+    "certifications": "Certifications",
+    "licenses": "Licenses",
+    "issuer": "Issuer",
+    "validUntil": "Valid Until",
+    "download": "Download Document"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Reach out to us for consultation and more information",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "company": "Company Name",
+      "phone": "Phone Number",
+      "service": "Service of Interest",
+      "selectService": "Select Service",
+      "message": "Message",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully! We will contact you soon.",
+      "error": "An error occurred. Please try again."
+    },
+    "info": {
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Operating Hours"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "readMore": "Read More",
+    "viewDetails": "View Details",
+    "backToList": "Back to List",
+    "share": "Share",
+    "download": "Download",
+    "notFound": "Page not found",
+    "backHome": "Back to Home"
+  },
+  "footer": {
+    "description": "A trusted environmental consultant for AMDAL, UKL-UPL, DELH/DPLH, Detailed RKL-RPL, RINTEK, PERTEK, and environmental compliance assistance.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contact": "Contact",
+    "followUs": "Follow Us",
+    "copyright": "Copyright",
+    "allRights": "All Rights Reserved"
+  }
+}

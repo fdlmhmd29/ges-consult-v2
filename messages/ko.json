@@ -1,0 +1,154 @@
+{
+  "nav": {
+    "home": "홈",
+    "about": "회사 소개",
+    "services": "서비스",
+    "portfolio": "포트폴리오",
+    "team": "전문가 팀",
+    "legality": "인증 및 자격",
+    "contact": "문의하기"
+  },
+  "home": {
+    "hero": {
+      "title": "지속 가능한 미래를 위한 신뢰할 수 있는 환경 솔루션",
+      "subtitle": "PT Greenfield Environment Solution은 기업 환경 규정 준수를 위해 AMDAL, UKL-UPL, DELH/DPLH, 세부 RKL-RPL, RINTEK, PERTEK 상담을 지원합니다.",
+      "cta": "지금 상담하기",
+      "learnMore": "자세히 알아보기"
+    },
+    "stats": {
+      "projects": "완료된 프로젝트",
+      "clients": "만족한 고객",
+      "provinces": "서비스 지역",
+      "years": "년 경험"
+    },
+    "services": {
+      "title": "서비스",
+      "subtitle": "비즈니스 환경 규정 준수를 위한 완벽한 솔루션",
+      "viewAll": "모든 서비스 보기",
+      "learnMore": "자세히 보기"
+    },
+    "portfolio": {
+      "title": "최근 프로젝트",
+      "subtitle": "완료한 프로젝트 포트폴리오",
+      "viewAll": "모든 프로젝트 보기"
+    },
+    "cta": {
+      "title": "협력할 준비가 되셨나요?",
+      "subtitle": "무료 상담을 위해 전문가 팀에 문의하세요",
+      "button": "문의하기"
+    }
+  },
+  "about": {
+    "title": "회사 소개",
+    "subtitle": "PT Greenfield Environment Solution에 대해 알아보세요",
+    "mission": {
+      "title": "미션",
+      "description": "책임 있는 개발을 지원하기 위해 혁신적이고 지속 가능한 환경 솔루션을 제공합니다."
+    },
+    "vision": {
+      "title": "비전",
+      "description": "다양한 산업 분야에서 신뢰받는 인도네시아 최고의 환경 컨설턴트가 되는 것입니다."
+    },
+    "values": {
+      "title": "핵심 가치",
+      "integrity": "진실성",
+      "excellence": "우수성",
+      "innovation": "혁신",
+      "sustainability": "지속가능성"
+    },
+    "history": {
+      "title": "회사 연혁",
+      "description": "최고의 환경 솔루션을 제공해온 여정"
+    }
+  },
+  "services": {
+    "title": "서비스",
+    "subtitle": "사업 요구에 맞춘 기술 문서, 환경 승인, 운영 규정 준수 지원",
+    "categories": {
+      "all": "모든 서비스",
+      "assessment": "환경 평가",
+      "compliance": "규정 준수",
+      "monitoring": "모니터링"
+    },
+    "detail": {
+      "overview": "개요",
+      "benefits": "이점",
+      "process": "프로세스",
+      "contact": "이 서비스에 관심이 있으신가요?"
+    }
+  },
+  "portfolio": {
+    "title": "포트폴리오",
+    "subtitle": "완료한 프로젝트",
+    "filter": {
+      "all": "모든 프로젝트",
+      "featured": "주요 프로젝트"
+    },
+    "detail": {
+      "client": "고객",
+      "location": "위치",
+      "year": "연도",
+      "category": "카테고리",
+      "description": "프로젝트 설명",
+      "outcomes": "성과"
+    }
+  },
+  "team": {
+    "title": "전문가 팀",
+    "subtitle": "경험이 풍부한 전문 팀",
+    "expertise": "전문 분야",
+    "credentials": "자격증",
+    "contact": "연락처"
+  },
+  "legality": {
+    "title": "인증 및 자격",
+    "subtitle": "회사 인증 및 법적 문서",
+    "certifications": "인증서",
+    "licenses": "라이선스",
+    "issuer": "발급 기관",
+    "validUntil": "유효기간",
+    "download": "문서 다운로드"
+  },
+  "contact": {
+    "title": "문의하기",
+    "subtitle": "상담 및 자세한 정보는 문의해 주세요",
+    "form": {
+      "name": "이름",
+      "email": "이메일 주소",
+      "company": "회사명",
+      "phone": "전화번호",
+      "service": "관심 서비스",
+      "selectService": "서비스 선택",
+      "message": "메시지",
+      "submit": "메시지 보내기",
+      "sending": "전송 중...",
+      "success": "메시지가 성공적으로 전송되었습니다! 곧 연락드리겠습니다.",
+      "error": "오류가 발생했습니다. 다시 시도해 주세요."
+    },
+    "info": {
+      "address": "주소",
+      "phone": "전화",
+      "email": "이메일",
+      "hours": "영업 시간"
+    }
+  },
+  "common": {
+    "loading": "로딩 중...",
+    "readMore": "더 읽기",
+    "viewDetails": "자세히 보기",
+    "backToList": "목록으로 돌아가기",
+    "share": "공유",
+    "download": "다운로드",
+    "notFound": "페이지를 찾을 수 없습니다",
+    "backHome": "홈으로 돌아가기"
+  },
+  "footer": {
+    "description": "AMDAL, UKL-UPL, DELH/DPLH, 세부 RKL-RPL, RINTEK, PERTEK 및 환경 규정 준수를 지원하는 신뢰할 수 있는 환경 컨설턴트입니다.",
+    "quickLinks": "빠른 링크",
+    "services": "서비스",
+    "contact": "연락처",
+    "followUs": "팔로우",
+    "copyright": "저작권",
+    "allRights": "모든 권리 보유"
+  }
+}
